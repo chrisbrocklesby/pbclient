@@ -1,6 +1,6 @@
 SHELL := /bin/bash
 MODULE ?= github.com/chrisbrocklesby/pbclient
-VERSION ?= v1.0.7
+VERSION ?= v1.0.8
 PKG_PAGE ?= https://pkg.go.dev/$(MODULE)
 PROXY_INFO_URL ?= https://proxy.golang.org/$(MODULE)/@v/$(VERSION).info
 
